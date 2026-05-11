@@ -1,6 +1,6 @@
 # Jalopy Save Editor
 
-A GUI save file editor for the game [Jalopy](https://store.steampowered.com/app/349050/Jalopy/) by Minskworks. Edit car parts, conditions, money, dirt, and more without touching a hex editor.
+A GUI save file editor for the game [Jalopy](https://store.steampowered.com/app/446020/Jalopy/) by Minskworks. Edit car parts, conditions, money, dirt, and more without touching a hex editor.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue) ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey) ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -23,8 +23,9 @@ A GUI save file editor for the game [Jalopy](https://store.steampowered.com/app/
 
 ## Usage
 
-```bash
 Download JalopySaveFileEditor.pyw 
+
+```bash
 Double click the file 
 ```
 
