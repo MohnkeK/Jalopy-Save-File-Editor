@@ -24,7 +24,8 @@ A GUI save file editor for the game [Jalopy](https://store.steampowered.com/app/
 ## Usage
 
 ```bash
-python jalopy_gui.py
+Download JalopySaveFileEditor.pyw 
+Double click the file 
 ```
 
 Then click **OPEN** and navigate to your save file, usually located at:
@@ -37,7 +38,6 @@ C:\Users\<YourName>\AppData\LocalLow\MinskWorks\Jalopy\Saves\Save.sfminsk
 
 - Always keep a backup of your save before editing. The tool creates one automatically as `Save.sfminsk.bak` on first save.
 - Part IDs and variant mappings were reverse-engineered from the game's binary save format and verified in-game. Some edge cases may still exist.
-- The save format is a .NET `BinaryFormatter` (NRBF) binary stream. This tool parses it directly without requiring any .NET runtime.
 
 ## License
 
